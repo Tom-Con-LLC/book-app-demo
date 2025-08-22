@@ -27,7 +27,9 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        {children}
+				<main className="mx-20 mt-12 bg-gray-700 rounded-lg shadow-md p-8">
+        	{children}
+				</main>
       </body>
     </html>
   );
